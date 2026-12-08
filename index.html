@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Signoff Shield for Confluence — Docs, Privacy &amp; Security</title>
+  <style>
+    :root {
+      --bg: #0b132b;
+      --surface: #ffffff;
+      --muted: #42526e;
+      --ink: #172b4d;
+      --accent: #0052cc;
+      --border: #dfe1e6;
+      --badge-bg: #e3fcef;
+      --badge-ink: #006644;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      color: var(--ink);
+      background: #f4f5f7;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #0b132b 0%, #0747a6 100%);
+      color: #fff;
+      padding: 48px 20px;
+    }
+    .wrap { max-width: 880px; margin: 0 auto; }
+    .pill {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--badge-ink);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+    h1 { margin: 12px 0 8px; font-size: 32px; }
+    header p { margin: 0; color: #deebff; max-width: 680px; }
+    nav {
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+    }
+    nav .wrap { display: flex; gap: 20px; flex-wrap: wrap; padding: 12px 20px; }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 14px; }
+    nav a:hover { text-decoration: underline; }
+    main { padding: 28px 20px 64px; }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 24px 28px;
+      margin-bottom: 20px;
+    }
+    h2 { margin-top: 0; font-size: 20px; }
+    h3 { font-size: 16px; margin-bottom: 6px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .meta { color: var(--muted); font-size: 13px; }
+    footer { text-align: center; color: var(--muted); font-size: 13px; padding: 24px 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <span class="pill">100% Runs on Atlassian · Zero External Data Egress</span>
+      <h1>Signoff Shield for Confluence</h1>
+      <p>Deterministic page approvals, Confluence Group sign-offs, zero-egress @mention notifications, Space Auto-Enroll, mandatory read confirmations, automatic edit invalidation, and tamper-evident SHA-256 audit exports built natively on Atlassian Forge.</p>
+    </div>
+  </header>
+  <nav>
+    <div class="wrap">
+      <a href="#quickstart">Quickstart Docs</a>
+      <a href="#privacy">Privacy Policy</a>
+      <a href="#security">Security &amp; Data Residency</a>
+      <a href="#terms">Terms of Service</a>
+      <a href="#support">Support</a>
+    </div>
+  </nav>
+  <main class="wrap">
+    <section id="quickstart">
+      <h2>Quickstart Documentation</h2>
+      <ol>
+        <li><strong>Single Page Setup (&lt;2 min):</strong> Open any published Confluence page, click <em>Signoff: Uncontrolled</em> right under the page title, open the <strong>Policy</strong> tab, select individual reviewers or Confluence Groups, set your M-of-N threshold and review cycle (30/90/180/365 days or Never), and click <strong>Save Policy &amp; Start Review</strong>.</li>
+        <li><strong>Global Group-Backed Templates, Bulk Apply &amp; Space Auto-Enroll:</strong> Open <strong>Apps &rarr; Signoff Shield Compliance</strong> to create reusable group-backed policy templates once. Open <strong>Space apps &rarr; Signoff Shield &rarr; Bulk &amp; Auto-Enroll</strong> to enroll up to 50 existing pages in 1 click or automatically enroll every newly published page (all pages or matching title keywords like <code>Policy, SOP, Runbook</code>).</li>
+        <li><strong>Zero-Egress Native @mention Alerts:</strong> Signoff Shield posts deduplicated Confluence <code>@mention</code> comments when review is requested, edits invalidate approval, read confirmation is needed, or review cycles reach 7-day warning or expiry&mdash;delivering native Confluence bell, email, and Slack alerts with zero external mail servers.</li>
+        <li><strong>Document Control Macro:</strong> Type <code>/Signoff Shield</code> inside any Confluence page editor to embed a print/PDF-ready compliance metadata header.</li>
+        <li><strong>Automatic Edit Invalidation &amp; Label Sync:</strong> Editing an approved page automatically transitions it to <em>Needs Re-Approval</em> and updates strictly scoped <code>signoff-*</code> labels for native CQL, Confluence Databases, and Rovo AI filtering.</li>
+        <li><strong>SOC 2 / ISO 27001 Evidence Export:</strong> Open <strong>Space apps &rarr; Signoff Shield &rarr; Audit Export</strong> (or Global Console for site-wide export) to generate formula-safe CSV or SHA-256 chain-verified JSON.</li>
+      </ol>
+    </section>
+
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
+      <p class="meta">Effective Date: December 8, 2026 &middot; Vendor: Chad Simon (Atlassian Marketplace Partner ID 116999615)</p>
+      <h3>1. Data Architecture &amp; Zero External Egress</h3>
+      <p>Signoff Shield is built exclusively on Atlassian Forge and qualifies for Atlassian's <strong>Runs on Atlassian</strong> program. The app does not operate external servers, external databases, or third-party analytics trackers. Customer data never leaves Atlassian Cloud.</p>
+      <h3>2. Data Processed Inside Your Atlassian Tenant</h3>
+      <ul>
+        <li>Confluence page metadata (page ID, space ID, title, version number, web URL)</li>
+        <li>Atlassian user identifiers (<code>accountId</code> and display name) and Confluence Group IDs/names for assigned owners, reviewers, approvers, and read confirmations</li>
+        <li>Compliance policy settings, approval/rejection notes, timestamps, and SHA-256 hash-chained audit events</li>
+        <li>Privacy-safe in-tenant operational counters (feature counts and redacted error summaries)</li>
+      </ul>
+      <p>Signoff Shield does <strong>not</strong> store Confluence page body contents, passwords, or external credentials.</p>
+      <h3>3. Data Retention &amp; Deletion</h3>
+      <p>All app data resides inside Atlassian Forge storage scoped to your Confluence Cloud installation and inherits your Atlassian Cloud data residency and uninstall lifecycle.</p>
+      <h3>4. Subprocessors &amp; Data Sharing</h3>
+      <p>We do not sell, share, or transmit customer data to any third party. Atlassian (as host of Forge Cloud) is the sole infrastructure provider.</p>
+    </section>
+
+    <section id="security">
+      <h2>Security &amp; Data Residency</h2>
+      <ul>
+        <li><strong>Runs on Atlassian:</strong> 100% Atlassian-hosted Forge compute and Forge KVS storage; zero external fetch permissions and zero Forge Remotes.</li>
+        <li><strong>Least-Privilege Scopes:</strong> Requests only minimal Confluence page/space/user/group read scopes, app storage, content label write scope strictly limited to <code>signoff-*</code> compliance labels, and footer comment write scope strictly for opt-in native <code>@mention</code> compliance notifications.</li>
+        <li><strong>Tamper-Evident Audit Chain:</strong> Every compliance event is linked via sequential SHA-256 hashes from <code>GENESIS</code> and verified before export.</li>
+        <li><strong>Export Hardening:</strong> All CSV exports neutralize spreadsheet formula-injection prefixes (<code>=</code>, <code>+</code>, <code>-</code>, <code>@</code>).</li>
+        <li><strong>Security Contact:</strong> Report security vulnerabilities to <a href="mailto:chad3124@gmail.com">chad3124@gmail.com</a>. We acknowledge reports within 48 hours.</li>
+      </ul>
+    </section>
+
+    <section id="terms">
+      <h2>Terms of Service (EULA)</h2>
+      <p>Use of Signoff Shield for Confluence is governed by the standard <a href="https://www.atlassian.com/licensing/marketplace/termsofuse" rel="noopener noreferrer">Atlassian Marketplace Terms of Use</a> and Atlassian's standard Marketplace EULA. Subscriptions, trials, renewals, and refunds are managed directly by Atlassian ("Paid via Atlassian"). The software is provided "as is" to assist with internal governance workflows and does not constitute legal or regulatory certification.</p>
+    </section>
+
+    <section id="support">
+      <h2>Support</h2>
+      <p>Need help, found a bug, or want to request a feature? Email <a href="mailto:chad3124@gmail.com">chad3124@gmail.com</a> with your Confluence Cloud site URL (if applicable) and a short description of the issue. Standard response target: within 2 business days.</p>
+    </section>
+  </main>
+  <footer>
+    &copy; 2026 Chad Simon &middot; Signoff Shield for Confluence
+  </footer>
+</body>
+</html>
