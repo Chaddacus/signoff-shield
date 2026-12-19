@@ -64,6 +64,11 @@
     ul { padding-left: 20px; }
     li { margin-bottom: 6px; }
     .meta { color: var(--muted); font-size: 13px; }
+    table.cmp { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 14px; }
+    table.cmp th, table.cmp td { border: 1px solid var(--border); padding: 10px 12px; text-align: left; vertical-align: top; }
+    table.cmp th { background: #f4f5f7; font-weight: 700; }
+    table.cmp th.win, table.cmp td.win { background: #f0fdf6; color: #005c3b; font-weight: 600; }
+    table.cmp th.win { background: #e3fcef; color: #006644; }
     footer { text-align: center; color: var(--muted); font-size: 13px; padding: 24px 20px; }
   </style>
 </head>
@@ -77,6 +82,7 @@
   </header>
   <nav>
     <div class="wrap">
+      <a href="#why-switch">Why Switch</a>
       <a href="#quickstart">Quickstart Docs</a>
       <a href="#privacy">Privacy Policy</a>
       <a href="#security">Security &amp; Data Residency</a>
@@ -85,6 +91,57 @@
     </div>
   </nav>
   <main class="wrap">
+    <section id="why-switch">
+      <h2>Why Teams Switch to Signoff Shield</h2>
+      <p>Legacy Confluence approval apps rely on external servers, tedious page-by-page setup, and steep enterprise pricing. Signoff Shield is architected from day one on Atlassian Forge (<strong>100% Runs on Atlassian</strong>) to deliver faster rollouts, instant InfoSec clearance, and auditor-grade cryptographic proof.</p>
+      <table class="cmp">
+        <thead>
+          <tr>
+            <th>Capability</th>
+            <th>Typical Legacy Approval Apps</th>
+            <th class="win">Signoff Shield (Runs on Atlassian)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Data Residency &amp; InfoSec</strong></td>
+            <td>External servers, third-party databases &amp; slow egress reviews</td>
+            <td class="win">100% Runs on Atlassian (Forge) &mdash; zero external data egress</td>
+          </tr>
+          <tr>
+            <td><strong>Rollout &amp; Administration</strong></td>
+            <td>Manual per-space or page-by-page configuration</td>
+            <td class="win">Global Group Templates + 1-Click Bulk Apply + Space Auto-Enroll</td>
+          </tr>
+          <tr>
+            <td><strong>Notifications &amp; Reminders</strong></td>
+            <td>Missing alerts, cron spam, or external mail relays</td>
+            <td class="win">Zero-egress native Confluence <code>@mention</code> alerts + dedup + 7d warnings</td>
+          </tr>
+          <tr>
+            <td><strong>Staff Turnover</strong></td>
+            <td>Broken individual reviewer lists when teammates change roles</td>
+            <td class="win">Confluence Groups + 1-click Sync Groups (immutable historical audits)</td>
+          </tr>
+          <tr>
+            <td><strong>Audit Trail Integrity</strong></td>
+            <td>Mutable status logs and raw unescaped CSV exports</td>
+            <td class="win">SHA-256 hash-chained chunked log + formula-safe CSV/JSON evidence</td>
+          </tr>
+          <tr>
+            <td><strong>Search, Databases &amp; Rovo AI</strong></td>
+            <td>Approval state trapped inside app-only storage</td>
+            <td class="win">Automatic <code>signoff-*</code> freshness labels + Document Control macro</td>
+          </tr>
+          <tr>
+            <td><strong>Pricing</strong></td>
+            <td>Complex add-ons &amp; steep mid-market tiers ($520+/mo at 500 users)</td>
+            <td class="win">All-inclusive from $10/mo (~35&ndash;40% lower at 100&ndash;500 seats)</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
     <section id="quickstart">
       <h2>Quickstart Documentation</h2>
       <ol>
